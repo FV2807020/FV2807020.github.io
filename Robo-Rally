@@ -1,67 +1,10 @@
 Part 1: The Build Process
-Describe how your team went from a blank table to a working robot. Write 1–2 paragraphs that answer these questions:
-What was the goal of Robo Rally, and what did your team decide mattered most for your robot (speed, accuracy, reliability, something else)? Why?
-The goal of robo rally was to build a robot thar was able to complete a race, and compete to see who could be fastest to finish the race.
-Describe your robot's design. What drivetrain, wheels, sensors, and attachments did you use, and why did you choose them over other options?
-We used a basic drive-train, a regular wheel attached to a motor on each side, with an omni-wheel behind both of them reliant on the traction built by the first wheels to drive them forward. We put on no other attachments besides wheels and what's needed for me to remotely control the robot using a controller.
-Describe your programming approach. What did your code do, and how did you decide on it (for example, driver control, autonomous, or a mix)?
-We had no code? We never coded anything, we only did driver control. (Did you do this with AI Mr Davison?)
-Did your design change as you built it? Describe at least one change you made and what caused it.
-My design changed through my usage of plastic parts instead of metal ones because of a shortage.
-What was the biggest problem you ran into while building or programming, and how did you solve it? How many tries did it take?
-I had an issue where I had a bad controller which would mess up how my robot drove. I singled the problem out with a wire-change, motor-change, wheel change, and then a controller change. 4 tries.
-How did you test your robot before race day? What did your tests tell you?
-I would make it run back and forth, and go around the room various ways, my tests told me about the bad-controller.
+The goal of robo rally was to build a robot that was able to complete a race, and compete to see who could be fastest to finish the race. We chose speed because it was the category most related to the goal. We used a basic drive-train, a regular wheel attached to a motor on each side, with an omni-wheel behind both of them reliant on the traction built by the first wheels to drive them forward. We put on no other attachments besides wheels and what's needed for me to remotely control the robot using a controller. The only bit of programming I did was finding out which ports to plug motors into, no actual programming was done during this project. My design changed through my usage of plastic parts instead of metal ones because of a shortage. I had an issue where I had a bad controller which would mess up how my robot drove. I singled the problem out with a wire-change, motor-change, wheel change, and then a controller change. I ended up with 4 tries. I would make it run back and forth, and go around the room various ways, my tests told me that the controller was the problem through swapping parts and testing them after.
 Part 2: What You Learned
-Explain what this project taught you, using examples from your own robot. Write 1–2 paragraphs that answer these questions:
-What did you learn about building and design? Point to a specific concept, such as gear ratios, center of gravity, friction, traction, or structural strength, and explain how it showed up in your robot.
-I learned  what specific parts of a robot need to be reinforced like the sides holding the brain and wheels, and which ones dont need to be like the ones holding the radio, battery, etc. You need a solid connection between points.
-What did you learn about programming? Point to a specific skill, such as loops, conditionals, sensor feedback, or motor control, and explain how you used it
-(we never programed in this project)
-What did you learn about troubleshooting? Describe how you figured out what was wrong when your robot did not do what you expected.
-I learned trouble-shooting is easy if you think of what could be an issue. I had an issue where I had a bad controller which would mess up how my robot drove. I singled the problem out with a wire-change, motor-change, wheel change, and then a controller change. 4 tries. 
-What is one thing you can do now that you could not do before this project?
-I can trouble-shoot way more effectively
-What surprised you? Describe something that did not work the way you predicted, and what you learned from it.
-I NEVER expected the controller to behave the way it did and I learned to always check the smallest things in troubleshooting, even the things I didn’t expect.
+I learned  what specific parts of a robot need to be reinforced like the sides holding the brain and wheels, and which ones dont need to be like the ones holding the radio, battery, etc. You need a solid connection between points. We never programmed or coded in this project besides basic wiring. I guess I learned which ports were left/right? I learned trouble-shooting is easy if you think of what could be an issue. I had an issue where I had a bad controller which would mess up how my robot drove. I singled the problem out with a wire-change, motor-change, wheel change, and then a controller change. 4 tries.  I can trouble-shoot way more effectively. I NEVER expected the controller to behave the way it did and I learned to always check the smallest things in troubleshooting, even the things I didn’t expect.
 Part 3: Race Day
-Tell the story of your race against the other team, and use evidence rather than opinion. Write 1–2 paragraphs that answer these questions:
-What was the result? Include times, scores, or finishing positions for both teams if you have them.
-Enemy teams - 47 seconds
-My team: 49 seconds 
-(The record was 44, average being 1:10)
-Did your robot perform the way you expected? Compare what you predicted in testing with what actually happened.
-Not exactly, my batteries fell off their containers.
-If something went wrong, what was the cause? Be specific about whether it was the design, the code, a mechanical failure, driver error, or something else, and how you know.
-The holders of the batteries weren’t installed right because of time constraints, material restraints, (e.g. we had to use plastic holders and they got loose because we would have to move them a lot to change batteries.)
-If something went right, what design or programming choice made the difference?
-I made sure to standardize wheel design to solve potential problems which made it faster.
-What did you notice about the other team's robot? Name one thing they did better than you, and one thing you did better than them.
-They made it longer, customized it which I didn’t do, but I did better in the design by using metal.
-Did the competition conditions (the field surface, other robots, the pressure of racing) change how your robot behaved compared with testing?
-No, I made sure to drive on the same floor as the race-track and my control was really good.
+The enemy team beat me by 2 seconds, 47 v 49 seconds. The average time was 1:10. I did really well even basically working on my own. My robot did not work exactly as intended, my batteries fell off their containers. The holders of the batteries weren’t installed right because of time constraints, material restraints, (e.g. we had to use plastic holders and they got loose because we would have to move them a lot to change batteries.) I made sure to standardize wheel design to solve potential problems which made it faster. The enemy team made their robot longer, customized it which I didn’t do, but I did better in the design by using metal. Competition conditions changed nothing. I made sure to drive on the same floor as the race-track and my control was really good.
 Part 4: What You Would Improve
-Imagine you get a second attempt. Write 1–2 paragraphs that answer these questions:
-Name the top two or three changes you would make to your robot's design, code, or strategy. For each one, explain the problem it fixes and what evidence from your build or race tells you it would help.
-I would get another controller. This was basically my only problem with driving.
-I would insert the battery holders all the way in. This would help me NOT drag my battery around and get slower.
-If you could only make one change, which would it be and why?
-Having a better controller, it takes importance over the battery holder.
-How would you test that the change worked? Describe what you would measure, such as time, distance traveled, or number of successful runs.
-I would test if  it drove straight or not.
-What would you do differently in how you planned or managed your time, apart from the robot itself?
-I would get the battery holder issue and controller issue solved quicker.
-Is there an idea from the other team's robot that you would borrow? Explain how you would adapt it.
-I would want to have actual gears on my robot based on another robot I made being WAY faster but it was extremely big. I would scale it down to just my 4 wheels using a basic enclosed box shape with the gears in it controlled by the axle driving the first wheel through it and into a gear which gives the back wheels more force.
+I would get another controller. This was basically my only problem with driving. I would insert the battery holders all the way in. This would help me NOT drag my battery around and get slower. Having a better controller would be my only change though, it takes importance over the battery holder. I would test if it drove straight or not. That was the only issue with the controller so making sure it drove straight at a fast pace was top priority. I would get the battery holder issue and controller issue solved quicker with better managed time. I would want to have actual gears on my robot based on another robot I made being WAY faster but it was extremely big. I would scale it down to just my 4 wheels using a basic enclosed box shape with the gears in it controlled by the axle driving the first wheel through it and into a gear which gives the back wheels more force.
 Part 5: Teamwork and Your Contribution
-This part is written by you alone, even though you worked with a team. Write 1 paragraph that answers these questions:
-What was your role on the team, and what specific work did you do (building, coding, testing, driving, documenting)?
-I drove, tested, built, and documented everything for my robot. 
-How did your team make decisions and divide the work? Did that system work well?
-I did all my work, it only ended up with 2 minor issues.
-Describe one disagreement or setback your team faced and how you handled it.
-I don't work well with people who aren’t motivated to work and struggled because of i
-What is one thing a teammate did that helped the team succeed?
-They retrieved pieces for me to work on the robot.
-What would you do differently as a teammate next time, such as communicating more, sharing tasks, or asking for help sooner?
-I would give the tasks I have more issues on to my teammates.
+I drove, tested, built, and documented everything for my robot. I did all my work, it only ended up with 2 minor issues. I work better in environments where my teammates are motivated well enough, so I didn't do well with teammates. I also dislike being asked questions in the middle of my thinking, which is why I chose to do most of the project myself. My teammates retrieved pieces for me to work on the robot. I would give the tasks I have more issues on to my teammates.
