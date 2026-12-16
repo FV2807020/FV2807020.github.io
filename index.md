@@ -9,7 +9,7 @@
 
 - Project 3.5: [Robo-Rally](Robo-Rally.md)
   
-- Project 4: !!! Not Ported !!!
+- Project 4: [RECF Pinnacle Engineering Notebook](RECFPEN.md)
   
 ## About Me
 
